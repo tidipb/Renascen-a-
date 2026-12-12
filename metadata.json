@@ -1,0 +1,6 @@
+{
+  "name": "Renascença Fênix Clube",
+  "description": "Aplicativo oficial do Renascença Fênix Clube — Gestão esportiva, elenco, partidas, estatísticas e história.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
